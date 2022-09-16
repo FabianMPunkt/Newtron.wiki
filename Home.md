@@ -1,6 +1,6 @@
 Welcome to the Newtron build-guide!
 
-# Parts list:
+# Parts list
 
 First up, heres all the parts you'll need:
 
@@ -14,7 +14,7 @@ First up, heres all the parts you'll need:
 - M4x20 Screws
 
 
-# Electronics:
+# Electronics
 
 Now let's go over all the connector cables you'll need to make.
 Refer to the [Schematic](CAD/Newtron_Schematic.pdf) for detailed wiring.
@@ -49,7 +49,7 @@ On the Display-Module, bend the 4 connector pins upwards so that they are staigh
 
 # Software
 
-## Arduino:
+## Arduino
 
 At first i was using one of these little [USB Host Boards](https://www.hobbytronics.co.uk/usb-host/usb-host-board-v24), sold by HobbyTronics and an Arduino Leonardo.
 These Host boards can, among many other cool things, take data from a USBSerial connection, and "convert" it to standard RX / TX signals.
@@ -58,13 +58,13 @@ All that code is still present.
 (files labeled with "Leonardo")
 
 
-## Teensy:
+## Teensy
 
 Then i figured out that all this would be much simpler using a Teensy 4.1, as it has a USB Host built in.
 It's essentially the same, only with some extra USB code that i ripped from [here](https://github.com/PaulStoffregen/USBHost_t36/blob/master/examples/Serial/Serial.ino).
 (files labeled with "Teensy")
 
-## Aduino IDE:
+## Aduino IDE
 
 If you came this far, you should already be familiar with some Arduino programming.
 
@@ -85,3 +85,9 @@ First you'll need to print all the [3D Printed parts](CAD/3MF/).
 Place the button in the little slot and screw on the 3.5mm jack like shown:
 
 <img src="https://user-images.githubusercontent.com/78741736/190461803-36ffaa26-fc16-4708-850e-d30724f0bfab.JPG" alt="" width="650"/>
+
+![20220915_202634](https://user-images.githubusercontent.com/78741736/190622855-94a4eced-1e6a-4896-91a4-cec08eff5c9e.JPG)
+
+![20220915_202833](https://user-images.githubusercontent.com/78741736/190622869-243038ef-0313-4509-baad-4b7da86af083.JPG)
+
+![20220915_202933](https://user-images.githubusercontent.com/78741736/190622871-4818b015-2966-46a9-86a1-d6a6110520af.JPG)
