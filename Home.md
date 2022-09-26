@@ -70,7 +70,7 @@ If you came this far, you should already be familiar with some Arduino programmi
 
 in short: just flash the [Teeny_Newtron_with_LCD](https://github.com/FabianMPunkt/Newtron/blob/main/Arduino/Teensy_Newtron_with_LCD/Teensy_Newtron_with_LCD.ino) file
 
-(You will also need the [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html) addon)
+(You will also need the [Teensyduino](https://www.pjrc.com/teensy/teensyduino.html) addon), if you use the old Arduino IDE. for 2.0.0 and newer, you can simply add the Teensy Board via the in-built board-manager
 
 Libraries needed:
 - LCD_I2C.h
